@@ -1,4 +1,8 @@
-# AccuKnox trainee assignment: Part 1
+# AccuKnox trainee assignment
+
+**All three problem statements: [ANSWERS.md](ANSWERS.md)** (Word copy: [ANSWERS.docx](ANSWERS.docx))
+
+## Part 1 code
 
 | Script | What it does | Output |
 |---|---|---|
